@@ -23,16 +23,31 @@ function LongDivisionDiagram() {
           </div>
         </div>
         <div className='flex'>
-          <div className='w-16 text-right pr-2 text-red-500 tracking-[0.2em]'>
-            -5
+          <div className='w-16 pr-2 text-red-500 tracking-[0.2em]'>
+            <div className='inline-flex items-center ml-3'>
+              <span className='text-red-500'>-5</span>
+              <svg
+                className='w-3.5 h-3.5 text-teal-600'
+                fill='none'
+                viewBox='0 0 24 24'
+                stroke='currentColor'
+                strokeWidth={2.5}
+              >
+                <path
+                  strokeLinecap='round'
+                  strokeLinejoin='round'
+                  d='M19 14l-7 7m0 0l-7-7m7 7V3'
+                />
+              </svg>
+            </div>
             <br />
-            <span className='text-black border-t border-slate-400 w-full inline-block mt-1 pt-1'>
+            <span className='text-teal-600 border-t border-slate-400 w-full inline-block mt-1 pt-1 pl-5 ml-1'>
               35
             </span>
             <br />
-            <span className='text-red-500'>-35</span>
+            <span className='text-red-500 ml-2'>-35</span>
             <br />
-            <span className='text-black border-t border-slate-400 w-full inline-block mt-1 pt-1 ml-2'>
+            <span className='text-black border-t border-slate-400 w-full inline-block mt-1 pt-1 pl-8 ml-2'>
               0
             </span>
           </div>
