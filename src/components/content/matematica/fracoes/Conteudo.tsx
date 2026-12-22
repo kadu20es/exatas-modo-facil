@@ -439,27 +439,6 @@ export function FractionTheory() {
               </li>
             </ol>
 
-            <ul className='mt-3 space-y-2 text-sm text-slate-700'>
-              <li className='mt-3  mb-3'>
-                <strong>Onde é usada:</strong> Para calcular fração de uma
-                fração (porcentagens sucessivas, probabilidade de eventos
-                independentes, escala e proporções).
-              </li>
-              <li className='mb-3'>
-                <strong>Erros comuns:</strong> Achar que precisa tirar MMC antes
-                de multiplicar, ou fazer a multiplicação "em cruz" (que só se
-                usa em igualdade de frações, na regra de três).
-              </li>
-              <li className='mb-3'>
-                <strong>Observações: </strong>
-                <MathText>
-                  {
-                    "Você pode simplificar qualquer numerador com qualquer denominador antes de multiplicar. Isso acontece porque a ordem dos fatores na multiplicação não altera o produto: $\\frac{a \\cdot c}{b \\cdot d} = \\frac{a}{d} \\cdot \\frac{c}{b}$."
-                  }
-                </MathText>
-              </li>
-            </ul>
-
             <div className='space-y-3 mt-4'>
               <div className='step' data-step='1'>
                 <MathText>{"\\[\\frac23\\times\\frac34\\]"}</MathText>
@@ -481,6 +460,27 @@ export function FractionTheory() {
                 <MathText>{"\\[\\frac6{12}=\\frac12\\]"}</MathText>
               </div>
             </div>
+
+            <ul className='mt-3 space-y-2 text-sm text-slate-700'>
+              <li className='mt-3  mb-3'>
+                <strong>Onde é usada:</strong> Para calcular fração de uma
+                fração (porcentagens sucessivas, probabilidade de eventos
+                independentes, escala e proporções).
+              </li>
+              <li className='mb-3'>
+                <strong>Erros comuns:</strong> Achar que precisa tirar MMC antes
+                de multiplicar, ou fazer a multiplicação "em cruz" (que só se
+                usa em igualdade de frações, na regra de três).
+              </li>
+              <li className='mb-3'>
+                <strong>Observações: </strong>
+                <MathText>
+                  {
+                    "Você pode simplificar qualquer numerador com qualquer denominador antes de multiplicar. Isso acontece porque a ordem dos fatores na multiplicação não altera o produto: $\\frac{a \\cdot c}{b \\cdot d} = \\frac{a}{d} \\cdot \\frac{c}{b}$."
+                  }
+                </MathText>
+              </li>
+            </ul>
           </article>
         </div>
 
@@ -611,18 +611,19 @@ export function FractionTheory() {
               }
             </p>
 
-            <div className='paper rounded-xl p-5 mt-4 text-sm'>
+            <div className='paper rounded-xl p-5 mt-4 text-base'>
               <div>
                 <b>{"Exemplo:"}</b>
                 <MathText>{" \\(\\frac12+\\frac13\\times\\frac34\\)"}</MathText>
               </div>
+              <br />
 
               <div className='mt-3'>
                 <MathText>
                   {"1. Multiplicação: \\(\\frac13\\times\\frac34=\\frac14\\)."}
                 </MathText>
               </div>
-
+              <br />
               <div>
                 <MathText>
                   {"2. Adição: \\(\\frac12+\\frac14=\\frac34\\)."}
